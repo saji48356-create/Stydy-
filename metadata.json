@@ -1,0 +1,6 @@
+{
+  "name": "HSC Study Assistant",
+  "description": "Bangladesh HSC Study Assistant & Smart Planner for Science, Humanities, and Business Studies",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
